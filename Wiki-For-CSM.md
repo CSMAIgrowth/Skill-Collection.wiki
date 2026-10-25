@@ -1,1 +1,7 @@
-Welcome to the wiki!
+# 关于本 Wiki
+
+本 wiki 是 SparkX CSM 团队知识库的**编译层**（知识页），源库为 Amanda 维护的 Obsidian 工作库，按 Karpathy llm-wiki 方法组织：原始材料（证据层）保留在本地库，本处仅承载提炼后的可执行知识页。
+
+- 导航从 [[Home]] 进入
+- 同步批次：2026-10-25（CSM SOP / 产品 / 概念 / 广告 四板块，115 页）
+- 页面体例与维护规则见本地库 AGENTS.md；本 wiki 由本地库单向推送，勿在此直接编辑（会被下次同步覆盖）
