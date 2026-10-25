@@ -1,4 +1,4 @@
-# SparkX 知识库 Wiki
+# 知识库 Wiki
 
 > 来源：Amanda 的 Obsidian 工作库（CSM SOP / 产品 / 概念 / 广告 四板块，2026-10-25 推送）。本 wiki 由本地知识库编译层同步，原始资料层不入库。
 
