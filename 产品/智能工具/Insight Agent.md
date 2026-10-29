@@ -61,4 +61,4 @@ Reporting Agent 偏"按模板生成结构化报告"（选设置项→确认大�
 ## 来源
 
 - 官方网页：[Insight Agent — 对话式广告分析与策略助手](https://doc.sparkx.io/zh-CN/articles/15253383-insight-agent)（SparkX 帮助中心）
-- 本地原文：Insight Agent（本地库原件）
+- 本地原文：来源：Insight Agent（原件保存在内部原始资料库）
